@@ -1,5 +1,5 @@
 - 👋 Всем **Доброго** Времени Суток!
 - 👀 **Я AnonimNEO** и создатель **NEO Organization**
-- 🌐 [Web-Site](https://anonimneo.github.io/NEO-Organization-Web-Site/)
+- 🌐 [Web-Site](https://anonimneo.github.io/NEO-Organization/)
 - 📫 связтся с нами можно по почте : **operawifi.mini.net.win.2000@gmail.com**
 - 🎦 Наш YouTube - [канал](https://www.youtube.com/channel/UCZvOEU_IDRsfK5j-JoNAVWg)
