@@ -1,6 +1,48 @@
-👋 Всем **Доброго** Времени Суток!
-👀 **Я AnonimNEO** и создатель **NEO Organization**
+# Всем **Доброго** Времени Суток!
+> [!WARNING]
+> Данный профиль также существует на [**Codeberg**](https://codeberg.org/AnonimNEO).
+
+> [!INFO]
+> **Я AnonimNEO** и создатель **NEO Organization**
+Мы занимаемся проектами разного назначения. У нас есть ряд проектов на **Python**. У нас есть [Youtube канал](https://www.youtube.com/channel/UCZvOEU_IDRsfK5j-JoNAVWg).
+
+
+> Чем можем тем и помогаем
+
+Наша главная цель не заработать, а помочь чем можем. На данный момент *(07.12.2026)*, все проекты опубликованы под лицензиями **GPLv3** или **AGPL**. Мы можем помочь в объективном обзоре, оценке или какой либо другой помощи с вашим проектом - если почитаем это важным и возможным.
+
+### Что мы используем?
+#### Языки програмирования:
+- Python3
+- чутка HTML, CSS И JS
+- Самую малость Bash
+- Слегка Markdown
+#### ПО
+- Linux
+- слегка VScodium
+- чутка Git
+- Kdenlive
+- Krita
+- Blender
+- ONLYOFFICE
+- VirualBox
+- немного Audacity
+- виндовс
+
+### Связь с нами
 - 🌐 [Веб-Сайт](https://anonimneo.github.io/NEO-Organization/)
-- 📫 связтся с нами можно по почте : **neo.organization.official@gmail.com**
-- Или в телеграмм [**группе**](https://t.me/helping_people_neo_organization)
-- 🎦 YouTube Отдела К - [канал](https://www.youtube.com/channel/UCZvOEU_IDRsfK5j-JoNAVWg)
+- Почтовые аддреса:
+  - **neo.organization.official@gmail.com**
+- Telegram [**группе**]([https://t.me/helping_people_neo_organization](https://t.me/Departament_K_NEO_Organization))
+- Matrix - @neoorganization:matrix.org
+- Linphone - sip:anonimneo@sip.linphone.org
+
+# Напоследок лишь напишу -
+Думайте сами и объективно.
+Не верьте всем, просто так.
+Не используйте проприетарное ПО, разработчики или издатель которого думает как лишь бы на вас заработать.
+Используйте **свободное** ПО, а также поддерживаете его *(ваша лучшая поддержка это его использование)*.
+Уважайте других и видите себя так, что бы вас уважали другие.
+Просто будьте людьми - не обладайте *качествами* которые делают из вас не человека.
+
+> Всем счастья и мира. Удачи!
