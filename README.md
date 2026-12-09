@@ -6,7 +6,7 @@
 > [![Codeberg](https://img.shields.io/badge/Codeberg-AnonimNEO-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)](https://codeberg.org/AnonimNEO)
 
 > [!NOTE]
-> **Я AnonimNEO** и создатель **NEO Organization**
+> **Я AnonimNEO** и создатель **NEO Organization**.
 
 <div align="center">
 
