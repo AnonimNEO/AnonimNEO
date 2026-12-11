@@ -14,7 +14,7 @@
 
 ### Что мы используем?
 
-#### Языки программирования:
+#### Языки програмирования и языки разметки:
 
 ![Python](https://img.shields.io/badge/Python3-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
